@@ -9,4 +9,4 @@ Bellow are the steps involved in reviewing a newly submitted package:
 * Experiment Data
 * Annotation
 
-For information about the software that powers https://tracker.bioconductor.org, see [New Package Tracker].
+For information about the software that powers https://tracker.bioconductor.org, see [[New Package Tracker]].
