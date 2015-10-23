@@ -3,3 +3,5 @@ The following list (which may be incomplete) is a collection of infrastructure r
 - https://github.com/Bioconductor/bioc_docker
 - https://github.com/Bioconductor/BBS-vagrant
 - https://github.com/Bioconductor/git-svn-bridge
+- https://github.com/Bioconductor/mirror
+- https://github.com/Bioconductor/bioc-cm
