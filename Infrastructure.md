@@ -4,5 +4,5 @@ The following list (which may be incomplete) is a collection of infrastructure c
 - https://github.com/Bioconductor/bioc_docker
 - https://github.com/Bioconductor/git-svn-bridge
 - https://github.com/Bioconductor/mirror
-- [Single Package Builder](https://github.com/Bioconductor/packagebuilder) - More info: https://github.com/Bioconductor/Bioconductor/wiki/New-Package-Tracker
+- [Single Package Builder](https://github.com/Bioconductor/packagebuilder) - More info: [New Package Tracker](https://github.com/Bioconductor/Bioconductor/wiki/New-Package-Tracker)
 - https://github.com/Bioconductor/BBS-vagrant
