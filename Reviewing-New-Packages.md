@@ -1,4 +1,6 @@
-From time-to-time, new packages are submitted for inclusion in Bioconductor.  These packages are tracked via the [_New Package Tracker_](https://tracker.bioconductor.org).  Newly submitted packages should meet the rules outlined on [Bioconductor.org](http://www.bioconductor.org/developers/package-submission/) .
+Packages newly submitted to Bioconductor should meet the following criteria [_Package Submission_](http://www.bioconductor.org/developers/package-submission/).
+
+When new packages are submitted, their review process is tracked via the [_New Package Tracker_](https://tracker.bioconductor.org).  
 
 Additionally, package reviewers should perform the following steps when reviewing a newly submitted package:
 
