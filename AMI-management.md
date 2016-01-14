@@ -3,7 +3,8 @@
 #### Purpose of Bioconductor AMIs
 
 #### Location detailing Bioconductor AMIs
-The Biocnoductor AMIs are listed here: http://www.bioconductor.org/help/bioconductor-cloud-ami/#ami_ids
+The Biocnoductor AMIs are listed here:
+    http://www.bioconductor.org/help/bioconductor-cloud-ami/#ami_ids
 
 #### How AMIs are created
 
