@@ -8,6 +8,5 @@ Additionally, package reviewers should perform the following steps when reviewin
     * Software
     * Experiment Data
     * Annotation
-2. ...
 
 For information about the software that powers https://tracker.bioconductor.org, see [[New Package Tracker]].
