@@ -1,7 +1,3 @@
-AWS is used for a variety of Bioconductor infrastructure.
-
-There are a few important areas to discuss : 
-
 1. [All Pages](https://github.com/Bioconductor/Bioconductor/wiki)
 2. [Welcome](https://github.com/Bioconductor/Bioconductor/wiki/Welcome)
 3. [Canonical locations of code repositories](https://github.com/Bioconductor/Bioconductor/wiki/Canonical-locations-of-code-repositories)
