@@ -1,3 +1,1 @@
-Below is the workflow for managing each members AWS keypair: 
-
-`# FIXME: Describe this process.`
+Deprecated, see https://github.com/Bioconductor/Bioconductor/blob/master/documentation/Keypair-management.md instead.
